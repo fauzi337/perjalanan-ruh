@@ -1,0 +1,9 @@
+# Dependencies & Remotion cache
+remotion/node_modules/
+remotion/.remotion/
+
+# Preview stills & temp artifacts (keep final rendered MP4)
+remotion/out/preview-*.png
+*.log
+.DS_Store
+Thumbs.db

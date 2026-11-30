@@ -1,0 +1,8 @@
+remotion/node_modules
+remotion/.remotion
+remotion/src
+remotion/out/preview-*.png
+remotion/tsconfig.json
+remotion/package.json
+remotion/package-lock.json
+remotion/remotion.config.ts
