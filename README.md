@@ -4,7 +4,7 @@ Visualisasi interaktif web & video vertikal (9:16) tentang perjalanan ruh (`من
 
 ## Struktur Project
 
-- `index.html` — Halaman web interaktif dark-cosmic (siap deploy langsung ke Vercel) lengkap dengan modal pemutar & tombol unduh video MP4.
+- `index.html` — Halaman web statis dark-cosmic (*video-only player* 9:16 + tombol unduh MP4, siap deploy langsung ke Vercel).
 - `remotion/out/perjalanan-ruh.mp4` — Hasil render video final (`1080×1920`, 30 fps, `57,8 detik`) dengan audio *639 Hz Serenade Harmony*.
 - `remotion/src/` — Source code Remotion (React + TypeScript):
   - `PerjalananRuh.tsx` — Komposisi utama & integrasi audio
